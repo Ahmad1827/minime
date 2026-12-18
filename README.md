@@ -63,6 +63,20 @@ Boats bob along on rolling waves: sailboats, a tugboat that puffs smoke, a steam
 - **Android**: touch a boat to make it toot, touch the water for a new boat, touch the sky for the whale. The seagull follows your finger.
 - Three seas, **Sunny Bay** (lighthouse), **Palm Island** and **Moonlit Sea** (a sleepy moon, a turning lighthouse beam, glowing windows). They change every 4 minutes, or right away with `Ctrl` + `Alt` + `N` (Android: both bottom corners).
 
+### 4. Little Baker 🧁
+A first counting game on a felt board: fuzzy felt pieces with stitched edges and soft shadows (a different look from the other three).
+A teddy-bear baker in a chef's hat stands next to a tray with **ten spots in two rows of five** (a "ten-frame", the classic counting board for little ones). Treats drop onto the tray one at a time, a big felt number shows how many there are, and every number has its own harp note that rises as the count goes up, so the music counts too. Each number also keeps its own color (1 red, 2 orange, 3 yellow...).
+- **Any letter or other key**: one more treat drops onto the tray, and the big number counts up.
+- **Numbers 1-9**: the tray is cleared and exactly that many treats are counted out, 1, 2, 3...
+- **0**: the tray is cleared and a big **0** shows that nothing is left.
+- **Space, Enter, mouse wheel**: the bear counts them all, and each treat hops in turn with its number.
+- **Down / left arrow, right click**: the bear eats one (take away one), and the number goes down.
+- **Up / right arrow**: one more.
+- **Mouse**: click a treat and it hops and shows its number. Click anywhere else for one more.
+- **Ten on the tray**: a party with confetti and a cheering bear, then the treats float away one by one, counting down 10, 9, 8 ... 0.
+- **Android**: touch the tray or the table for one more, a treat to make it hop, the bear to feed him one, and the wall for the bear to count them all.
+- Three bakeries, **Cookie Kitchen** (cookies), **Cupcake Party** (cupcakes) and **Snowy Night** (gingerbread). They change every 4 minutes, or right away with `Ctrl` + `Alt` + `N` (Android: both bottom corners).
+
 ## What is blocked (inside a game)
 Every key, including the Windows key, Alt+Tab, Alt+F4, Ctrl+Esc, Ctrl+Shift+Esc and the Sticky Keys popup.
 Every monitor gets its own full copy of the game, showing the same thing on each, as if it were the only screen. The windows stay on top and keep the screen from sleeping.
@@ -79,12 +93,12 @@ The menu card (a live picture of the game), the input lock, every monitor, the s
 
 ## Project layout
 - `windows/`: the Windows shell. `Program.cs` (app, menu ↔ game), `Menu.cs`, `Session.cs` (input lock + one window per monitor), `Harp.cs` (sound), `Game.cs` (game interface + list of games).
-- `windows/Games/LittleKnight/`, `windows/Games/LittlePilot/`, `windows/Games/LittleSailor/`: the games.
-- `android/src/com/foryusef/`: the Android shell (menu, pinned game screen, sound). `android/src/com/foryusef/littleknight/`, `.../littlepilot/`, `.../littlesailor/`: the games.
+- `windows/Games/LittleKnight/`, `windows/Games/LittlePilot/`, `windows/Games/LittleSailor/`, `windows/Games/LittleBaker/`: the games.
+- `android/src/com/foryusef/`: the Android shell (menu, pinned game screen, sound). `android/src/com/foryusef/littleknight/`, `.../littlepilot/`, `.../littlesailor/`, `.../littlebaker/`: the games.
 
 ## Build
 Double-click `build.bat` on Windows, or run `./build.sh` from WSL. It uses the C# compiler that comes with Windows, so nothing extra needs to be installed.
-Previews without locking anything: `ForYusef.exe --menu menu.png`, `--pilot prefix` for Little Pilot, `--sailor prefix` for Little Sailor, and for Little Knight `--snapshot`, `--gallery`, `--mirror`, `--themes`.
+Previews without locking anything: `ForYusef.exe --menu menu.png`, `--pilot prefix` for Little Pilot, `--sailor prefix` for Little Sailor, `--baker prefix` for Little Baker (also writes frame times), and for Little Knight `--snapshot`, `--gallery`, `--mirror`, `--themes`.
 
 ## Android
 Install `ForYusef.apk` on the phone or tablet (allow "install unknown apps" when asked). Android 7.0 or newer.
