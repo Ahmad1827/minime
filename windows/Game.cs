@@ -56,6 +56,7 @@ namespace ForYusef
         {
             LittleKnight.LittleKnightGame.Info,
             LittlePilot.PilotGame.Info,
+            LittleSailor.SailorGame.Info,
             // next game goes here
         };
     }

@@ -51,6 +51,18 @@ A little propeller plane with a pilot in goggles flies by itself over hills, tre
 - **Android**: touch anywhere for a balloon. The plane follows your finger.
 - Three skies, **Sunny Morning**, **Pink Sunset** and **Starry Night**. They change every 4 minutes with a page-turn, or right away with `Ctrl` + `Alt` + `N` (Android: both bottom corners).
 
+### 3. Little Sailor ⛵
+A picture-book harbor: thick ink outlines, flat bright colors and dotted skies (a different look from both other games).
+Boats bob along on rolling waves: sailboats, a tugboat that puffs smoke, a steamer, rubber ducks. A seagull glides around the sky, and boats sail in by themselves now and then, so the sea is never empty.
+- **Letters A-Z**: a sailboat pops up out of the water with that letter on its sail, and the letter jumps out big.
+- **Numbers 0-9**: that many rubber ducks pop up in a row, numbered 1, 2, 3..., in rising notes so the music counts along (0 makes ten).
+- **Space, Enter, mouse wheel**: a big friendly whale comes up and blows a fountain.
+- **Arrow keys**: a fish jumps out of the water (left and right arrows choose the way).
+- **Other keys**: boats, jumping fish, the whale.
+- **Mouse**: the seagull follows it. Click a boat and it toots and hops. Click the water and a new boat pops up. A right click makes a fish jump right there.
+- **Android**: touch a boat to make it toot, touch the water for a new boat, touch the sky for the whale. The seagull follows your finger.
+- Three seas, **Sunny Bay** (lighthouse), **Palm Island** and **Moonlit Sea** (a sleepy moon, a turning lighthouse beam, glowing windows). They change every 4 minutes, or right away with `Ctrl` + `Alt` + `N` (Android: both bottom corners).
+
 ## What is blocked (inside a game)
 Every key, including the Windows key, Alt+Tab, Alt+F4, Ctrl+Esc, Ctrl+Shift+Esc and the Sticky Keys popup.
 Every monitor gets its own full copy of the game, showing the same thing on each, as if it were the only screen. The windows stay on top and keep the screen from sleeping.
@@ -67,12 +79,12 @@ The menu card (a live picture of the game), the input lock, every monitor, the s
 
 ## Project layout
 - `windows/`: the Windows shell. `Program.cs` (app, menu ↔ game), `Menu.cs`, `Session.cs` (input lock + one window per monitor), `Harp.cs` (sound), `Game.cs` (game interface + list of games).
-- `windows/Games/LittleKnight/`, `windows/Games/LittlePilot/`: the games.
-- `android/src/com/foryusef/`: the Android shell (menu, pinned game screen, sound). `android/src/com/foryusef/littleknight/`, `.../littlepilot/`: the games.
+- `windows/Games/LittleKnight/`, `windows/Games/LittlePilot/`, `windows/Games/LittleSailor/`: the games.
+- `android/src/com/foryusef/`: the Android shell (menu, pinned game screen, sound). `android/src/com/foryusef/littleknight/`, `.../littlepilot/`, `.../littlesailor/`: the games.
 
 ## Build
 Double-click `build.bat` on Windows, or run `./build.sh` from WSL. It uses the C# compiler that comes with Windows, so nothing extra needs to be installed.
-Previews without locking anything: `ForYusef.exe --menu menu.png`, `--pilot prefix` for Little Pilot, and for Little Knight `--snapshot`, `--gallery`, `--mirror`, `--themes`.
+Previews without locking anything: `ForYusef.exe --menu menu.png`, `--pilot prefix` for Little Pilot, `--sailor prefix` for Little Sailor, and for Little Knight `--snapshot`, `--gallery`, `--mirror`, `--themes`.
 
 ## Android
 Install `ForYusef.apk` on the phone or tablet (allow "install unknown apps" when asked). Android 7.0 or newer.
