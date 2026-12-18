@@ -10,6 +10,8 @@
 // Previews without locking anything:
 //   ForYusef.exe --menu out.png
 //   ForYusef.exe --pilot prefix   (Little Pilot: one picture per sky, plus a sky change)
+//   ForYusef.exe --sailor prefix  (Little Sailor: one picture per sea, plus a sea change)
+//   ForYusef.exe --baker prefix   (Little Baker: one picture per bakery, the party, eating, a change, frame times)
 //   ForYusef.exe --snapshot out.png  /  --gallery out.png  /  --mirror out.png  /  --themes prefix   (Little Knight)
 
 using System;
@@ -32,6 +34,8 @@ namespace ForYusef
                 {
                     case "--menu": MenuView.Snapshot(args[1], 1920, 1080); return;
                     case "--pilot": ForYusef.LittlePilot.PilotGame.Snapshot(args[1]); return;
+                    case "--sailor": ForYusef.LittleSailor.SailorGame.Snapshot(args[1]); return;
+                    case "--baker": ForYusef.LittleBaker.BakerGame.Snapshot(args[1]); return;
                     case "--snapshot": LK.Scene.Snapshot(args[1]); return;
                     case "--gallery": LK.Scene.Gallery(args[1]); return;
                     case "--mirror": LK.Scene.Mirror(args[1]); return;
